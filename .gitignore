@@ -1,0 +1,5 @@
+/target/
+/todo.exe
+tasks.json
+tasks.json.*
+tasks.lock
